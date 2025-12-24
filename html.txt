@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AdCraft Agency | Facebook Ads & Shopify Experts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>AdCraft Agency</h2>
+  <a href="#contact" class="nav-btn">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>We Craft Profitable Ads<br> & High-Converting Shopify Stores</h1>
+  <p>Facebook Ads & Shopify Experts with 3+ Years Experience</p>
+  <a href="#contact" class="btn">Get Free Consultation</a>
+</section>
+
+<section class="about reveal">
+  <h2>About Us</h2>
+  <p>
+    AdCraft Agency helps eCommerce brands scale using Facebook Ads
+    and conversion-focused Shopify website design.
+  </p>
+</section>
+
+<section class="services reveal">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">Facebook & Instagram Ads</div>
+    <div class="card">Ad Scaling & ROAS Optimization</div>
+    <div class="card">Shopify Store Design</div>
+    <div class="card">Theme Customization</div>
+    <div class="card">Conversion Optimization</div>
+  </div>
+</section>
+
+<section class="why reveal">
+  <h2>Why Choose Us?</h2>
+  <ul>
+    <li>✔ 3+ Years Experience</li>
+    <li>✔ Performance-Based Strategy</li>
+    <li>✔ Clear Communication</li>
+    <li>✔ Worldwide Clients</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact reveal">
+  <h2>Contact Us</h2>
+  <p>Email: adcraftagency@gmail.com</p>
+  <p>WhatsApp: +923237051751</p>
+  <a href="https://wa.me/923237051751" class="btn">Chat on WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2025 AdCraft Agency</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
